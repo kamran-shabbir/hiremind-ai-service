@@ -1,0 +1,39 @@
+name: Feature request
+description: Propose new functionality
+title: "[Feature]: "
+labels: ["type:feature"]
+body:
+  - type: input
+    id: task
+    attributes:
+      label: Task ID
+      placeholder: HM-000
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / user story
+      description: As a ..., I want ..., so that ...
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true
+  - type: checkboxes
+    id: repos
+    attributes:
+      label: Affected repositories
+      options:
+        - label: hiremind-ai-frontend
+        - label: hiremind-ai-backend
+        - label: hiremind-ai-service
+        - label: hiremind-ai-docs
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options: [high, medium, low]

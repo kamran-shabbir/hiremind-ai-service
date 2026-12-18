@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Architecture & API contracts
+    url: https://github.com/kamran-shabbir/hiremind-ai-docs
+    about: System architecture, ADRs and OpenAPI contracts for HireMind AI.
