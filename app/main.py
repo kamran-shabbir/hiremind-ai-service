@@ -1,5 +1,9 @@
 """Application factory and ASGI entry point."""
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 from fastapi import FastAPI
 
 from app import __version__
