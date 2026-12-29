@@ -2,7 +2,7 @@
 
 from fastapi import APIRouter, Depends
 
-from app.api.v1.routes import health
+from app.api.v1.routes import health, screening
 from app.core.security import require_internal_api_key
 
 api_router = APIRouter()
@@ -17,5 +17,5 @@ def v1_ping() -> dict[str, str]:
     return {"status": "ok"}
 
 
-# v1_router.include_router(<feature>.router)
+v1_router.include_router(screening.router)
 api_router.include_router(v1_router)
